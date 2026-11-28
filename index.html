@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Islamia Educational Grammar School | Taleem, Tarbiyat aur Roshan Mustaqbil</title>
+    <meta name="description" content="Islamia Educational Grammar School provides quality education in a safe, disciplined and supportive learning environment. Explore academics, admissions, facilities and school activities." />
+    <meta property="og:title" content="Islamia Educational Grammar School | Taleem, Tarbiyat aur Roshan Mustaqbil" />
+    <meta property="og:description" content="Islamia Educational Grammar School provides quality education in a safe, disciplined and supportive learning environment. Explore academics, admissions, facilities and school activities." />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+
+    <!-- School Favicon & App Icons -->
+    <link rel="icon" type="image/x-icon" href="/favicon.ico" />
+    <link rel="icon" type="image/jpeg" href="/school-logo.jpg" />
+    <link rel="apple-touch-icon" href="/school-logo.jpg" />
+
+    <!-- Window.fetch Compatibility Guard: prevents TypeError when third-party scripts or extensions assign to window.fetch -->
+    <script>
+      (function() {
+        try {
+          var origFetch = window.fetch;
+          var customFetch = origFetch;
+          
+          try {
+            Object.defineProperty(window, 'fetch', {
+              get: function() {
+                return customFetch;
+              },
+              set: function(val) {
+                customFetch = val;
+              },
+              configurable: true,
+              enumerable: true
+            });
+          } catch (e) {}
+
+          if (typeof Window !== 'undefined' && Window.prototype) {
+            try {
+              var desc = Object.getOwnPropertyDescriptor(Window.prototype, 'fetch');
+              if (desc && !desc.set) {
+                Object.defineProperty(Window.prototype, 'fetch', {
+                  get: function() {
+                    return customFetch;
+                  },
+                  set: function(val) {
+                    customFetch = val;
+                  },
+                  configurable: true,
+                  enumerable: true
+                });
+              }
+            } catch (e2) {}
+          }
+        } catch (err) {}
+      })();
+    </script>
+
+    <!-- Google Fonts: Poppins and Noto Nastaliq Urdu -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Nastaliq+Urdu:wght@400;600;700&family=Poppins:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet" />
+    <!-- Schema.org JSON-LD Structured Data for School / Educational Organization -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "School",
+      "name": "Islamia Educational Grammar School",
+      "alternateName": "اسلامیہ ایجوکیشنل گرامر اسکول",
+      "description": "Islamia Educational Grammar School is committed to providing quality education in a safe, disciplined and supportive learning environment where students can develop academically, morally and socially.",
+      "url": "https://islamia-grammar-school.edu.pk",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "J8P5+563, Dhair Shahdara Town",
+        "addressLocality": "Lahore, Pakistan"
+      },
+      "telephone": "03268806002",
+      "email": "islamiaeducationalgrammarsch@gmail.com",
+      "educationalLevel": ["Play Group", "Nursery", "Prep / KG", "Primary Classes", "Middle Classes"]
+    }
+    </script>
+    <script type="module" crossorigin src="/assets/index-CwLg9koS.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-B3SU6b8M.css">
+  </head>
+  <body class="bg-slate-50 text-slate-800 font-sans antialiased selection:bg-amber-500 selection:text-white">
+    <div id="root"></div>
+  </body>
+</html>
+
